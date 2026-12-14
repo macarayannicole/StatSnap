@@ -84,6 +84,7 @@ statistical-analysis-library/
 ├── requirements.txt
 ├── LICENSE
 └── README.md
+└── Docs                      #Documentation
 ```
 
 ### OOP principles
