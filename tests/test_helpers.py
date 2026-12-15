@@ -36,6 +36,7 @@ class TestParseNumbers(unittest.TestCase):
     def test_non_string(self):
         with self.assertRaises(TypeError):
             parse_numbers([1, 2])
+            
 
     def test_empty_text_gives_empty_list(self):
         self.assertEqual(parse_numbers("  "), [])
@@ -108,3 +109,5 @@ class TestStatisticsHelpers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
